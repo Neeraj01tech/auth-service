@@ -1,0 +1,63 @@
+# ===========================
+# Eclipse IDE files
+# ===========================
+/.classpath
+/.project
+/.settings/
+
+# ===========================
+# SonarLint / analysis caches
+# ===========================
+/.sonarlint/
+
+# ===========================
+# Maven build output (all modules)
+/target/
+
+# ===========================
+# Logs
+# ===========================
+*.log
+
+# ===========================
+# Temporary / backup files
+# ===========================
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+
+# ===========================
+# IDE-specific folders
+# ===========================
+/.idea/
+/.vscode/
+
+# ===========================
+# OS-specific files
+# ===========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===========================
+# Java compiled files
+# ===========================
+*.class
+
+# ===========================
+# Package distributions
+# ===========================
+*.jar
+*.war
+*.ear
+
+# ===========================
+# Environment files
+# ===========================
+.env
+
+# ===========================
+# Optional: IntelliJ module outputs
+# ===========================
+out/
